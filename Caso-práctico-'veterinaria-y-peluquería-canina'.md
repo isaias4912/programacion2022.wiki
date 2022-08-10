@@ -1,0 +1,2 @@
+##respondiendo desde la pregunta 4). Ampliar respuesta y borrar este comentario.
+Los dueños de las mascotas entregaron su información con un fin justificado, distinto al que se presenta en el caso. La responsabilidad de la divulgación de los datos personales es primeramente del dueño de la veterinaria al entregar material conteniendo información innecesaria para el trabajo del programador, segundo, el criterio de la persona creando la página web, al no plantearse la irrelevancia y el peligro de subir datos personales ajenos. 
